@@ -4183,5 +4183,203 @@
 "athlete": "אלון רינות",
 "club": "הפועל מטפסי ת\"א",
 "place": 36
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "ברברה ספרונובה",
+"club": "מכבי טס\"ה",
+"place": 1
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "עומר וייס",
+"club": "מכבי טס\"ה",
+"place": 2
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "זהר שחר",
+"club": "מכבי לוין חדרה",
+"place": 3
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "נועם פדידה",
+"club": "הפועל מטפסי ת\"א",
+"place": 3
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "אביגיל כרמלי",
+"club": "הפועל מטפסי ת\"א",
+"place": 3
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "תמר טג'ר",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 6
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "מיקה גורן",
+"club": "הפועל מטפסי ת\"א",
+"place": 7
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "ניר הוברמן",
+"club": "מכבי ונגה פתח תקווה",
+"place": 7
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "עמית גולדשטיין",
+"club": "מכבי טס\"ה",
+"place": 7
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "מעיין זלצמן",
+"club": "מכבי טס\"ה",
+"place": 10
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "ליאור מרום",
+"club": "הפועל מטפסי ת\"א",
+"place": 11
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "אופיר יוסף",
+"club": "הפועל מטפסי ת\"א",
+"place": 12
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "שנהב רום",
+"club": "מכבי רחובות - מועדון לנינג'ה וטיפוס",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "טל וולף",
+"club": "מכבי מאנקיז נתניה",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "תלמה יתום",
+"club": "מכבי טס\"ה",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "נטע זקש- אדרעי",
+"club": "מכבי טס\"ה",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "יערה גזית",
+"club": "מכבי מאנקיז נתניה",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "דניאל ויינשטיין",
+"club": "הפועל מטפסי ת\"א",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "תמר לפידות",
+"club": "מכבי ונגה פתח תקווה",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "נועה אביב",
+"club": "מכבי ונגה פתח תקווה",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "יולי הדר",
+"club": "הפועל מטפסי ת\"א",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "גילי גרנס",
+"club": "מכבי מאנקיז נתניה",
+"place": 22
 }
 ]
