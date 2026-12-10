@@ -4381,5 +4381,248 @@
 "athlete": "גילי גרנס",
 "club": "מכבי מאנקיז נתניה",
 "place": 22
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "מאיה הוכרמן דרימר",
+"club": "אסא טכניון",
+"place": 2
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U21",
+"pool": "open",
+"athlete": "עלמה ספיר הלוי",
+"club": "הפועל מטפסי ת\"א",
+"place": 1
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U21",
+"pool": "open",
+"athlete": "עדה קרלסברון",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 3
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "עופר קדים",
+"club": "הפועל מטפסי ת\"א",
+"place": 5
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "ליה עמירן",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 9
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "אביגיל בן צבי",
+"club": "מכבי טס\"ה",
+"place": 10
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "יובל עובדיה",
+"club": "הפועל מטפסי ת\"א",
+"place": 6
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "רעות רם",
+"club": "הפועל מטפסי ת\"א",
+"place": 11
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "ירדן צ'רני",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 4
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "ליבי רחל הדר",
+"club": "מכבי טס\"ה",
+"place": 12
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "יובל רם",
+"club": "הפועל מטפסי ת\"א",
+"place": 13
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "עדי יוסף",
+"club": "הפועל מטפסי ת\"א",
+"place": 14
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "לוטם שרון",
+"club": "מכבי טס\"ה",
+"place": 7
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "נועה ששון",
+"club": "מכבי מאנקיז נתניה",
+"place": 8
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "שילי זהב",
+"club": "מכבי ונגה פתח תקווה",
+"place": 15
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "יסמין מרום",
+"club": "מכבי מאנקיז נתניה",
+"place": 16
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "רותם צוברי",
+"club": "הפועל מטפסי ת\"א",
+"place": 17
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "אלומה ברנד",
+"club": "מכבי טס\"ה",
+"place": 18
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "זוהר רמות טל",
+"club": "מכבי רחובות - מועדון לנינג'ה וטיפוס",
+"place": 19
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "הילי שוורץ",
+"club": "מכבי טס\"ה",
+"place": 20
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "אלונה גודמן",
+"club": "הפועל מטפסי ת\"א",
+"place": 20
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "רחל אמה להן",
+"club": "הפועל מטפסי ת\"א",
+"place": 20
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "נטע וול",
+"club": "מכבי מאנקיז נתניה",
+"place": 23
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "שחר אשכנזי",
+"club": "מכבי מאנקיז נתניה",
+"place": 24
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "נויה ברוקס",
+"club": "מכבי ונגה פתח תקווה",
+"place": 25
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "U21",
+"pool": "open",
+"athlete": "נעמה ברק",
+"club": "אימונים טיפוס עצמה",
+"place": 26
+},
+{
+"comp": "B-L3",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "סטלה קוזלינר מורוז",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 27
 }
 ]
