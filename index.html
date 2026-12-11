@@ -17,6 +17,10 @@ body { padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inse
 /* Inside the federation site (iframe): the host page already shows the logo and the title */
 html.nr-embedded .nr-logo, html.nr-embedded .nr-title { display: none; }
 html.nr-embedded body { padding-top: 4px; }
+/* Back link to the national competitions landing page (same as the league pages) */
+.nr-back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; font-size: 15px; color: var(--color-fg-muted); text-decoration: none; font-family: var(--nr-font, inherit); }
+.nr-back:hover { color: var(--color-fg); }
+@media print { .nr-back { display: none; } }
 .dash-skeleton { color: transparent; background: color-mix(in srgb, var(--color-fg) 8%, transparent); border-radius: 4px; }
 </style>
 <script>if (window.parent !== window) document.documentElement.classList.add('nr-embedded');</script>
@@ -269,6 +273,7 @@ html.nr-embedded body { padding-top: 4px; }
 </style>
 
 <div class="nr" dir="rtl" lang="he">
+  <a class="nr-back" href="https://ilca.org.il/%D7%A1%D7%A4%D7%95%D7%A8%D7%98/%D7%AA%D7%97%D7%A8%D7%95%D7%99%D7%95%D7%AA-%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%95%D7%AA/" target="_top"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg><span>חזרה לתחרויות לאומיות</span></a>
   <header class="nr-mast" id="top">
     <div class="nr-mast-text">
       <div class="nr-eyebrow">התאחדות הטיפוס בישראל · עונת 2026/27</div>
