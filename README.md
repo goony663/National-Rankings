@@ -7,5 +7,6 @@ The Israeli national climbing rankings (boulder and lead, adults and youth), sea
 - `data/competitions.json` – the season calendar.
 - `data/scoring.json` – points tables from the national ranking rules.
 - `data/abroad.json` – points from results abroad (youth championships, world ranking).
+- `data/elite.json` – extras for the Elite League (ליגת העל) page on the federation site: full venue, categories, registration close date and Drive results folder per Elite League competition, and the joint U15+U17 list for its U17 podium cards. That page reads `results.json`, `competitions.json` and `elite.json` from here, so updating the rankings also updates it.
 
 After each competition only the files in `data/` change. No ID numbers or birth dates are stored here.
