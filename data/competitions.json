@@ -78,7 +78,8 @@
   "short": "ליגת העל 2",
   "start": "2026-12-23",
   "end": "2026-12-23",
-  "venue": "The Wall"
+  "venue": "The Wall",
+  "closed": true
  },
  {
   "id": "L-YNC",
