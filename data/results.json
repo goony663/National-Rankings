@@ -5164,5 +5164,122 @@
 "athlete": "רועי שטטר",
 "club": "מכבי מאנקיז נתניה",
 "place": 56
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "ברברה ספרונובה",
+"club": "מכבי טס\"ה",
+"place": 1
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "נועם פדידה",
+"club": "מטפסי תל אביב",
+"place": 2
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "תמר טג'ר",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 3
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "אופיר יוסף",
+"club": "מטפסי תל אביב",
+"place": 4
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "שנהב רום",
+"club": "מכבי רחובות - מועדון לנינג'ה וטיפוס",
+"place": 5
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "עמית גולדשטיין",
+"club": "מכבי טס\"ה",
+"place": 6
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "מעיין זלצמן",
+"club": "מכבי טס\"ה",
+"place": 7
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "טליה נרדי",
+"club": "מכבי רוקיז חולון",
+"place": 8
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "יולי הדר",
+"club": "מטפסי תל אביב",
+"place": 9
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "שירה שחף",
+"club": "מכבי רוקיז חולון",
+"place": 10
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "מיקה גורן",
+"club": "מטפסי תל אביב",
+"place": 11
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "אופק לוסטגרטן",
+"club": "מכבי רוקיז חולון",
+"place": 12
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U17",
+"pool": "U17",
+"athlete": "תלמה יתום",
+"club": "מכבי טס\"ה",
+"place": 13
 }
 ]
