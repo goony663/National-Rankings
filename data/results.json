@@ -5281,5 +5281,284 @@
 "athlete": "תלמה יתום",
 "club": "מכבי טס\"ה",
 "place": 13
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "נעה שירן",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 1
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "ירדן צ'רני",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 2
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "נגה רמיאל",
+"club": "מכבי טס\"ה",
+"place": 3
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "יובל עובדיה",
+"club": "מטפסי תל אביב",
+"place": 4
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "ליה עמירן",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 5
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "בר לוי",
+"club": "מכבי טס\"ה",
+"place": 6
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "עלמה עוזר",
+"club": "מכבי רוקיז חולון",
+"place": 7
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "שילי זהב",
+"club": "מכבי ונגה פתח תקווה",
+"place": 8
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "לוטם שרון",
+"club": "מכבי טס\"ה",
+"place": 9
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "עדי יוסף",
+"club": "מטפסי תל אביב",
+"place": 10
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "ADULT",
+"pool": "open",
+"athlete": "נועה ששון",
+"club": "מכבי מאנקיז נתניה",
+"place": 11
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "הילי שוורץ",
+"club": "מכבי טס\"ה",
+"place": 12
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "יעל גונדה",
+"club": "אימונים טיפוס עצמה",
+"place": 13
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "תמרה שנקר רבינוביץ",
+"club": "מגדל שגיא",
+"place": 13
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U21",
+"pool": "open",
+"athlete": "נעמה ברק",
+"club": "אימונים טיפוס עצמה",
+"place": 15
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "נטע וול",
+"club": "מכבי מאנקיז נתניה",
+"place": 16
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "open",
+"athlete": "ליהיא יונה",
+"club": "מכבי מאנקיז נתניה",
+"place": 17
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U21",
+"pool": "U21",
+"athlete": "נעמה ברק",
+"club": "אימונים טיפוס עצמה",
+"place": 1
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "נגה רמיאל",
+"club": "מכבי טס\"ה",
+"place": 1
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "יובל עובדיה",
+"club": "מטפסי תל אביב",
+"place": 2
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "ליה עמירן",
+"club": "טופ נתניה- מועדון טיפוס ספורטיבי",
+"place": 3
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "בר לוי",
+"club": "מכבי טס\"ה",
+"place": 4
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "עלמה עוזר",
+"club": "מכבי רוקיז חולון",
+"place": 5
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "שילי זהב",
+"club": "מכבי ונגה פתח תקווה",
+"place": 6
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "לוטם שרון",
+"club": "מכבי טס\"ה",
+"place": 7
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "עדי יוסף",
+"club": "מטפסי תל אביב",
+"place": 8
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "הילי שוורץ",
+"club": "מכבי טס\"ה",
+"place": 9
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "יעל גונדה",
+"club": "אימונים טיפוס עצמה",
+"place": 10
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "תמרה שנקר רבינוביץ",
+"club": "מגדל שגיא",
+"place": 11
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "נטע וול",
+"club": "מכבי מאנקיז נתניה",
+"place": 12
+},
+{
+"comp": "L-L2",
+"gender": "W",
+"cat": "U19",
+"pool": "U19",
+"athlete": "ליהיא יונה",
+"club": "מכבי מאנקיז נתניה",
+"place": 13
 }
 ]
